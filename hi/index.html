@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="ANSHUflix - Stream movies and TV shows online. Watch unlimited content anytime, anywhere.">
+    <title>ANSHUflix — Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ====== NAVBAR ====== -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-left">
+            <a href="#" id="logo" class="logo">ANSHUFLIX</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#" class="nav-link active" data-page="home">Home</a></li>
+                <li><a href="#" class="nav-link" data-page="tvshows">TV Shows</a></li>
+                <li><a href="#" class="nav-link" data-page="movies">Movies</a></li>
+                <li><a href="#" class="nav-link" data-page="new">New & Popular</a></li>
+                <li><a href="#" class="nav-link" data-page="mylist">My List</a></li>
+            </ul>
+        </div>
+        <div class="nav-right">
+            <div class="search-container" id="searchContainer">
+                <button class="search-btn" id="searchToggle" aria-label="Search">
+                    <i class="fas fa-search"></i>
+                </button>
+                <input type="text" class="search-input" id="searchInput" placeholder="Titles, people, genres">
+            </div>
+            <button class="nav-icon" id="notificationBtn" aria-label="Notifications">
+                <i class="fas fa-bell"></i>
+                <span class="notification-badge">3</span>
+            </button>
+            <div class="profile-menu" id="profileMenu">
+                <div class="profile-avatar" id="profileAvatar">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect fill='%23e50914' width='100' height='100'/%3E%3Ctext x='50' y='65' font-size='50' text-anchor='middle' fill='white' font-family='Arial'%3EA%3C/text%3E%3C/svg%3E"
+                        alt="Profile">
+                </div>
+                <div class="profile-dropdown" id="profileDropdown">
+                    <div class="dropdown-profile">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect fill='%23e50914' width='100' height='100'/%3E%3Ctext x='50' y='65' font-size='50' text-anchor='middle' fill='white' font-family='Arial'%3EA%3C/text%3E%3C/svg%3E"
+                            alt="">
+                        <span>Anshu</span>
+                    </div>
+                    <div class="dropdown-divider"></div>
+                    <a href="#" class="dropdown-item"><i class="fas fa-user"></i> Manage Profiles</a>
+                    <a href="#" class="dropdown-item"><i class="fas fa-exchange-alt"></i> Transfer Profile</a>
+                    <a href="#" class="dropdown-item"><i class="fas fa-user-circle"></i> Account</a>
+                    <a href="#" class="dropdown-item"><i class="fas fa-question-circle"></i> Help Center</a>
+                    <div class="dropdown-divider"></div>
+                    <a href="#" class="dropdown-item"><i class="fas fa-sign-out-alt"></i> Sign out of Neatflix</a>
+                </div>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ====== MOBILE MENU ====== -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="mobile-menu-close" id="mobileMenuClose"><i class="fas fa-times"></i></button>
+        <ul>
+            <li><a href="#" class="mobile-link active" data-page="home">Home</a></li>
+            <li><a href="#" class="mobile-link" data-page="tvshows">TV Shows</a></li>
+            <li><a href="#" class="mobile-link" data-page="movies">Movies</a></li>
+            <li><a href="#" class="mobile-link" data-page="new">New & Popular</a></li>
+            <li><a href="#" class="mobile-link" data-page="mylist">My List</a></li>
+        </ul>
+    </div>
+
+    <!-- ====== NOTIFICATION PANEL ====== -->
+    <div class="notification-panel" id="notificationPanel">
+        <h3>Recent Notifications</h3>
+        <div class="notification-item unread">
+            <img src="images/poster_scifi.png" alt="">
+            <div>
+                <p><strong>New Arrival:</strong> Cosmic Odyssey is now available</p>
+                <span>2 hours ago</span>
+            </div>
+        </div>
+        <div class="notification-item unread">
+            <img src="images/poster_action.png" alt="">
+            <div>
+                <p><strong>Continue Watching:</strong> Shadow Protocol — Episode 5</p>
+                <span>1 day ago</span>
+            </div>
+        </div>
+        <div class="notification-item">
+            <img src="images/poster_horror.png" alt="">
+            <div>
+                <p><strong>Trending Now:</strong> The Haunting is #1 in your country</p>
+                <span>3 days ago</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ====== MAIN CONTENT ====== -->
+    <main id="mainContent">
+
+        <!-- HERO BANNER -->
+        <section class="hero" id="heroBanner">
+            <div class="hero-slides" id="heroSlides">
+                <!-- Slides injected by JS -->
+            </div>
+            <div class="hero-content" id="heroContent">
+                <span class="hero-badge">
+                    <i class="fas fa-fire"></i> #1 in Movies Today
+                </span>
+                <h1 class="hero-title" id="heroTitle">Neon Horizons</h1>
+                <p class="hero-description" id="heroDesc">
+                    In a world where technology and humanity collide, one rogue operative must navigate the neon-soaked
+                    underbelly of a dystopian megacity to uncover a conspiracy that threatens to unravel the very fabric
+                    of civilization.
+                </p>
+                <div class="hero-meta" id="heroMeta">
+                    <span class="meta-rating"><i class="fas fa-star"></i> 9.2</span>
+                    <span class="meta-year">2026</span>
+                    <span class="meta-duration">2h 18m</span>
+                    <span class="meta-badge">4K</span>
+                    <span class="meta-badge">HDR</span>
+                </div>
+                <div class="hero-actions">
+                    <button class="btn btn-play" id="heroPlayBtn">
+                        <i class="fas fa-play"></i> Play
+                    </button>
+                    <button class="btn btn-info" id="heroInfoBtn">
+                        <i class="fas fa-info-circle"></i> More Info
+                    </button>
+                    <button class="btn btn-icon" id="heroAddBtn" aria-label="Add to list">
+                        <i class="fas fa-plus"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="hero-indicators" id="heroIndicators">
+                <!-- Dots injected by JS -->
+            </div>
+            <div class="hero-gradient"></div>
+        </section>
+
+        <!-- CONTENT ROWS -->
+        <div class="content-area" id="contentArea">
+            <!-- Rows injected by JS -->
+        </div>
+
+    </main>
+
+    <!-- ====== MOVIE DETAIL MODAL ====== -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal" id="movieModal">
+            <button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+            <div class="modal-banner" id="modalBanner">
+                <div class="modal-banner-gradient"></div>
+                <div class="modal-banner-actions">
+                    <button class="btn btn-play"><i class="fas fa-play"></i> Play</button>
+                    <button class="btn btn-icon modal-icon" aria-label="Add to list"><i
+                            class="fas fa-plus"></i></button>
+                    <button class="btn btn-icon modal-icon" aria-label="Like"><i class="fas fa-thumbs-up"></i></button>
+                </div>
+            </div>
+            <div class="modal-body">
+                <div class="modal-info">
+                    <div class="modal-info-left">
+                        <div class="modal-meta">
+                            <span class="modal-match">98% Match</span>
+                            <span class="modal-year" id="modalYear">2026</span>
+                            <span class="modal-duration" id="modalDuration">2h 18m</span>
+                            <span class="modal-quality">HD</span>
+                        </div>
+                        <p class="modal-description" id="modalDescription"></p>
+                    </div>
+                    <div class="modal-info-right">
+                        <p><span class="info-label">Cast:</span> <span id="modalCast"></span></p>
+                        <p><span class="info-label">Genres:</span> <span id="modalGenres"></span></p>
+                        <p><span class="info-label">This show is:</span> <span id="modalTags"></span></p>
+                    </div>
+                </div>
+                <div class="modal-episodes" id="modalEpisodes">
+                    <h3>More Like This</h3>
+                    <div class="modal-similar" id="modalSimilar">
+                        <!-- Similar items injected by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="footer">
+        <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+        <div class="footer-links">
+            <a href="#">Audio Description</a>
+            <a href="#">Help Center</a>
+            <a href="#">Gift Cards</a>
+            <a href="#">Media Center</a>
+            <a href="#">Investor Relations</a>
+            <a href="#">Jobs</a>
+            <a href="#">Terms of Use</a>
+            <a href="#">Privacy</a>
+            <a href="#">Legal Notices</a>
+            <a href="#">Cookie Preferences</a>
+            <a href="#">Corporate Information</a>
+            <a href="#">Contact Us</a>
+        </div>
+        <p class="footer-service">Service Code: <a href="#">NFLX-2026</a></p>
+        <p class="footer-copy">&copy; 2026 Neatflix. All rights reserved. <br>A Netflix clone for educational purposes.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
